@@ -1,0 +1,41 @@
+# Datasets & images
+dataset/
+dataset_jpg/
+dataset_pdf/
+dataset_png_pages/
+dataset_resized/
+dataset_same_size/
+cropped_dataset/
+cropped_resized/
+_qc/
+report_assets/
+results/
+results_compare/
+"New folder"/
+
+# Model weights
+*.pth
+*.pt
+*.onnx
+
+# Large media
+*.tif
+*.tiff
+*.png
+*.jpg
+*.jpeg
+*.pdf
+
+# Reports / logs
+report.html
+*.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editor
+.vscode/
+.claude/
